@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://granadoscarlos240121-arch.github.io/sticker-audio-studio-descargas/sitemap.xml
+Sitemap: https://stickeraudiostudio.github.io/sitemap.xml
